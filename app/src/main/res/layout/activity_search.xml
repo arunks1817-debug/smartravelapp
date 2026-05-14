@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Search Buses"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:textColor="#000000"
+            android:paddingBottom="25dp"/>
+
+        <EditText
+            android:id="@+id/fromEdit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="From"
+            android:textColor="#000000"
+            android:textColorHint="#666666"
+            android:background="#EEEEEE"
+            android:padding="15dp"
+            android:layout_marginBottom="20dp"/>
+
+        <EditText
+            android:id="@+id/toEdit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="To"
+            android:textColor="#000000"
+            android:textColorHint="#666666"
+            android:background="#EEEEEE"
+            android:padding="15dp"
+            android:layout_marginBottom="20dp"/>
+
+        <EditText
+            android:id="@+id/dateEdit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Travel Date"
+            android:textColor="#000000"
+            android:textColorHint="#666666"
+            android:background="#EEEEEE"
+            android:padding="15dp"
+            android:layout_marginBottom="30dp"/>
+
+        <Button
+            android:id="@+id/searchBusBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Search Available Buses"
+            android:textSize="18sp"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#1A73E8"
+            android:padding="15dp"/>
+
+    </LinearLayout>
+
+</ScrollView>
